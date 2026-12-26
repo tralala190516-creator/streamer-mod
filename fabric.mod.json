@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "sgiveaway",
+  "version": "1.0.0",
+  "name": "Streamer Giveaway",
+  "environment": "client",
+  "entrypoints": { "client": ["sk.giveaway.GiveawayMod"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.2", "java": ">=25", "fabric-api": "*" }
+}
